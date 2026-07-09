@@ -1,7 +1,7 @@
 using WorldRank.Domain.Enums;
 using WorldRank.Domain.Exceptions;
 
-namespace WorldRank.Domain
+namespace WorldRank.Domain.Wallets
 {
 	public class Wallet : IWallet
 	{
@@ -59,6 +59,18 @@ namespace WorldRank.Domain
 			Balance = newBalance;
 		}
 
-		public override string ToString() => $"Balance -> {Balance} Currency -> {Currency} IsBlocked -> {IsBlocked}";
+        public void ForceWithdraw(decimal amount)
+        {
+        
+
+            if (IsBlocked)
+                throw new WalletBlockedException(Currency);
+
+            Balance = Balance - amount;
+        }
+
+
+
+        public override string ToString() => $"Balance -> {Balance} Currency -> {Currency} IsBlocked -> {IsBlocked}";
 	}
 }

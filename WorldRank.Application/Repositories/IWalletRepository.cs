@@ -1,4 +1,4 @@
-using WorldRank.Domain;
+using WorldRank.Domain.Wallets;
 using WorldRank.Domain.Enums;
 
 namespace WorldRank.Application

@@ -1,6 +1,6 @@
 using WorldRank.Domain.Enums;
 
-namespace WorldRank.Domain
+namespace WorldRank.Domain.Wallets
 {
 	public interface IWallet
 	{
@@ -14,5 +14,7 @@ namespace WorldRank.Domain
 		void SetBalance(decimal balance);
 		void Deposit(decimal amount);
 		void Withdraw(decimal amount);
-	}
+		void ForceWithdraw(decimal amount);
+
+    }
 }
