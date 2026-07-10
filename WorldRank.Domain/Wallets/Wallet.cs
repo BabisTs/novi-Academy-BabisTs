@@ -69,8 +69,6 @@ namespace WorldRank.Domain.Wallets
             Balance = Balance - amount;
         }
 
-
-
         public override string ToString() => $"Balance -> {Balance} Currency -> {Currency} IsBlocked -> {IsBlocked}";
 	}
 }
