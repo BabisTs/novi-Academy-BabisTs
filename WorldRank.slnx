@@ -1,3 +1,6 @@
 <Solution>
+  <Project Path="WorldRank.Application/WorldRank.Application.csproj" Id="a8dc76a7-6e2d-49d8-89e1-09a3e4dc29c7" />
+  <Project Path="WorldRank.Domain/WorldRank.Domain.csproj" Id="8a39636d-ba5e-4ad8-893b-343e55e37cdf" />
+  <Project Path="WorldRank.Infrastructure/WorldRank.Infrastructure.csproj" Id="9dd1f696-0a63-4ec3-a537-f4bf6e328665" />
   <Project Path="WorldRank/WorldRank.csproj" />
 </Solution>
